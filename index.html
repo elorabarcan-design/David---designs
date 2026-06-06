@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Designs — Professional Websites at a Flat Price</title>
+  <meta name="description" content="Freelance web designer building fast, mobile-friendly landing pages for small businesses. Cheap flat price, no monthly fees." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">David<span>Designs</span></a>
+      <nav class="nav-links">
+        <a href="#pricing">Pricing</a>
+        <a href="#how">How It Works</a>
+        <a href="#contact" class="nav-cta">Get a Mockup</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Section 1: Hero -->
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <span class="badge">🟢 Status: Available for New Projects This Month</span>
+      <h1>Professional Websites.<br />Cheap Flat Price. No Monthly Fees.</h1>
+      <p class="subtitle">I build fast, mobile-friendly landing pages for small businesses to help them get found on Google.</p>
+      <a href="#contact" class="btn btn-primary">Get My Free Mockup</a>
+    </div>
+  </section>
+
+  <!-- Section 2: Fixed Pricing Menu -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <h2 class="section-title">Fixed Pricing. No Surprises.</h2>
+      <p class="section-subtitle">See exactly what you pay, upfront.</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Standard Page</h3>
+          <p class="price">$40 <span>– $50</span></p>
+          <ul>
+            <li>1-page landing site</li>
+            <li>Mobile responsive</li>
+            <li>Contact form</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Choose Standard</a>
+        </div>
+        <div class="price-card featured">
+          <span class="tag">Most Popular</span>
+          <h3>Multi-Page Site</h3>
+          <p class="price">$60 <span>– $75</span></p>
+          <ul>
+            <li>Up to 4 custom pages</li>
+            <li>Home, Services, Contact</li>
+            <li>Basic SEO setup</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Choose Multi-Page</a>
+        </div>
+        <div class="price-card">
+          <h3>Premium Setup</h3>
+          <p class="price">$80 <span>– $90</span></p>
+          <ul>
+            <li>Advanced layouts</li>
+            <li>Cool animations</li>
+            <li>Automated booking calendar</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Choose Premium</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: How It Works -->
+  <section id="how" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-subtitle">Three quick steps from idea to launch.</p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <h3>Free Prototype</h3>
+          <p>Send me your logo, and I'll sketch a quick concept of your site for free.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <h3>Coding</h3>
+          <p>Once you like the design, I build the live site using fast, modern code.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <h3>Launch</h3>
+          <p>We connect your domain, take it live, and you pay only when it is 100% finished.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Contact Form -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Let's Build Your Website</h2>
+      <p class="section-subtitle">Fill in the form and I'll send your free mockup.</p>
+      <form class="contact-form" action="https://formsubmit.co/your-email@example.com" method="POST">
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="instagram">Instagram Link</label>
+          <input type="url" id="instagram" name="instagram" placeholder="https://instagram.com/yourbusiness" />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your business and what you need..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Get My Free Mockup</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> David Designs. Built fast, priced fair.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
